@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safar</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            height: 80px;
+            background: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            height: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .left i {
+            font-size: 1.8em;
+            cursor: pointer;
+        }
+
+        .left span {
+            font-size: 1.9em;
+            font-weight: bold;
+            margin-left: 10px;
+            color: #333;
+            background-color: rgb(255, 105, 15);
+            ;
+            font-weight: 900;
+            color: #ffffff;
+            padding: 5PX;
+            border-radius: 5px;
+        }
+
+        .left i {
+            margin-right: 30PX;
+        }
+
+        .right {
+            display: flex;
+            align-items: baseline;
+            justify-content: baseline;
+        }
+
+        .right i {
+            font-size: 2.5em;
+            color: red;
+            cursor: pointer;
+            margin-right: 20px;
+        }
+
+        .right button {
+            padding: 10px 20px;
+            font-size: 1em;
+            background-color: rgb(255, 105, 15);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .container {
+            margin-top: auto;
+            padding: 20px;
+            /* text-align: center; */
+            background-color: #f0f3f5;
+            height: 80vh;
+
+        }
+
+        .hero {
+            display: flex;
+            /* justify-content: center; */
+            /* align-items: center; */
+            margin-top: 50px;
+            /* height: 70vh; */
+            padding-left: 10vh;
+        }
+
+        .left-child h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #333;
+            font-weight: 800;
+            color: #192024;
+            font-family: 'TT Hoves Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            white-space: pre-line;
+            line-height: 56px;
+            letter-spacing: 3px;
+        }
+
+        .left-child h1 span {
+            color: rgb(255, 105, 15);
+            height: 4px;
+            width: 6px;
+        }
+
+        .right-child img {
+            width: 500px;
+
+            /* padding-left: 20vh; */
+            /* margin-right: -3px; */
+            /* margin-top: -44px; */
+            margin-left: 20px;
+
+        }
+
+        ul {
+            list-style-type: none;
+            margin-top: 20px;
+            font-size: 1.2em;
+            text-align: left;
+            padding-left: 20px;
+            color: #444;
+            display: flex;
+            gap: 30px;
+            padding-top: 30px;
+        }
+
+        li {
+            height: 50px;
+            width: 50px;
+            background-color: rgb(255, 105, 15);
+            /* border: 2px solid rgb(0, 0, 0); */
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        }
+
+
+        li i {
+            /* color: #f5f5f5; */
+            color: hsl(0, 0%, 100%);
+            font-size: 1.5em;
+        }
+
+        .box-text {
+            display: flex;
+            gap: 44px;
+            padding-left: 20px;
+            padding-right: 55px;
+            margin-top: 10px;
+            font-weight: 600;
+            color: #000000d0;
+            align-items: center;
+        }
+
+        .form-name {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .Form {
+            /* border: 1px solid #000000; */
+            padding: 30px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #ffffff;
+            margin-top: 30px;
+            box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .form-row {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-row input {
+            width: 20VH;
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .form-row button {
+            padding: 10px 20px;
+            font-size: 1em;
+            background-color: rgb(255, 105, 15);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        @media screen and (max-width:900px) {
+            .hero {
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+            }
+
+            nav {
+                height: 100%;
+                display: flex;
+                justify-content: space-between;
+                flex-direction: column;
+                align-items: center;
+                padding: 0 20px;
+                gap: 30px;
+            }
+
+            header {
+                height: auto;
+                padding: 10px 0;
+
+            }
+
+
+            .form-row {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .right-child img {
+                display: none;
+
+            }
+
+            .Form {
+                flex-direction: column;
+                gap: 15px;
+                width: 70%;
+                justify-content: center;
+                align-items: center;
+
+            }
+
+            .left-child {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            ul {
+                flex-direction: column;
+            }
+
+            h1 {
+                font-size: 2em;
+                line-height: 40px;
+                width: 50%;
+            }
+
+            .container {
+                height: auto;
+            }
+
+            .box-text {
+                flex-direction: column;
+            }
+
+        }
+
+        .container1 {
+            height: 80vh;
+            width: 100%;
+            background-color: #fafbfc;
+
+
+        }
+
+        h2 {
+            text-align: center;
+            padding-top: 40px;
+            font-size: 3em;
+            color: #000000;
+            font-weight: 900;
+        }
+
+        .box1 img {
+            width: 300px;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .box1 {
+            display: inline-block;
+            padding: 10px;
+            box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+            border-radius: 10px;
+            text-align: center;
+
+
+        }
+
+        .box1 h3 {
+            margin-top: 10px;
+            font-size: 1.5em;
+            color: #333;
+        }
+
+        .main-container {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+            padding-top: 15vh;
+        }
+
+        .price {
+            margin-top: 10px;
+            font-size: 1.2em;
+            font-weight: 700;
+            color: rgb(255, 105, 15);
+            font-size: 1.5em;
+        }
+
+        .box p {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .img1 {
+            width: 200px;
+            height: 150px;
+            object-fit: fill;
+            margin-top: 50px;
+        }
+
+        .container2 {
+            padding: 20px;
+            text-align: center;
+            background-color: #f0f3f5;
+            height: 50vh;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .container3 {
+            padding: 20px;
+            text-align: center;
+            background-color: #f0f3f5;
+            height: auto;
+            margin-top: 40px;
+        }
+
+        .container3 img {
+            width: 90%;
+            height: auto;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 1em;
+            background-color: rgb(255, 105, 15);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        footer {
+            height: 20vh;
+            background-color: #fff;
+            box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        footer span {
+            margin: 0 15px;
+            color: #666;
+            font-size: 0.9em;
+        }
+        footer img {
+            height: 40px;
+            margin: 10px 15px;
+            align-items: center;
+        }
+        footer i {
+            color: red;
+        }
+
+        .box1 .time {
+            margin-top: 10px;
+            font-size: 1em;
+            color: #666;
+        }
+.box1 :hover {
+    transform: scale(1.05); 
+    transition: transform 0.5s ease;
+     background-color:rgb(255, 105, 15);
+     box-shadow: rgb(255, 105, 15);
+     
+    
+}
+.box1:hover .price {
+    color:       #000000;
+}
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <nav>
+            <div class="left">
+                <i class="fa-solid fa-bars"></i>
+                <span>S</span><span>A</span><span>F</span><span>A</span><SPAN>R</SPAN>
+            </div>
+            <div class="right">
+                <i class="fa-solid fa-heart"></i>
+                <BUtton>Sign in</BUtton>
+            </div>
+        </nav>
+    </header>
+    
+    <div data-aos="zoom-out-up"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+    <div class="container">
+
+            
+            
+        <div class="hero">
+            <div class="left-child">
+                <h1 class="animate__zoomIn">Compare flight deals from 100s of sites <span>.</span></h1>
+                <!-- <p>Find the best prices on flights, hotels, and car rentals all in one place. Start your journey with
+                    Safar today!</p> -->
+                    
+                    <ul>
+                        <li><i class="fa-solid fa-plane-arrival"></i></li>
+                        <li><i class="fa-solid fa-bed"></i></li>
+                        <li><i class="fa-solid fa-car"></i></li>
+                        <li><i class="fa-solid fa-umbrella"></i></li>
+                        <li><i class="fa-brands fa-ideal"></i></li>
+                    </ul>
+                    <div class="box-text">
+                        <p>Flight</p>
+                        <p>Stay</p>
+                        <p>Car</p>
+                        <p>Pakages</p>
+                        <p>AI Mode</p>
+                    </div>
+                    <div class="form-name">
+                        <span>Rount-trip</span><i class="fa-thin fa-angle-down"></i>
+                    <span>0-bag</span><i class="fa-thin fa-angle-down"></i>
+                </div>
+                <div class="Form">
+                    <div class="form-row">
+                        <input type="text" placeholder="From?">
+                        <input type="text" placeholder="To?">
+                        <input type="date" placeholder="Departure">
+                        <input type="text" placeholder="Return">
+                        <input type="number" placeholder="1 Adult, Economy">
+                        <button>Search</button>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            <div class="right-child"><img src="pic1.png" alt="flights"></div>
+        </div>
+        
+    </div>
+</div>
+
+    
+    <div class="container">
+        <div data-aos="fade-up"
+     data-aos-anchor-placement="bottom-bottom">
+     
+
+            
+            <h2>Travel deals under $314</h2>
+        <div class="main-container">
+            <div class="box1">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/26/e4/3a/majestic-lansdowne-bridge.jpg?w=1000&h=-1&s=1"
+                alt="Sukkur">
+                <h3>Sukkur</h3>
+                <div class="time">1h 10m, non-stop</div>
+                <span>Sun 12/14</span><span>Sun 12/21</span>
+                <div class="price"> From $314</div>
+            </div>
+            
+            
+            <div class="box1">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/1c/c7/08/multan-ghanta-ghar.jpg?w=2400&h=-1&s=1"
+                alt="Multan">
+                <h3>Multan</h3>
+                <div class="time">1h 10m, non-stop</div>
+                <span>Sun 12/14</span><span>Sun 12/21</span>
+                <div class="price"> From $148</div>
+            </div>
+            
+            
+            <div class="box1">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/9e/b5/8c/great-to-see-the-ceremony.jpg?w=2200&h=800&s=1"
+                alt="lAHORE">
+                <h3>Sukkur</h3>
+                <div class="time">1h 10m, non-stop</div>
+                <span>Sun 12/14</span><span>Sun 12/21</span>
+                <div class="price"> From $150</div>
+            </div>
+            
+            
+            
+            
+            <div class="box1">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/05/a5/54/the-sweet-beauty-of-pakistan.jpg?w=800&h=-1&s=1"
+                alt="Islamabad">
+                <h3>Sukkur</h3>
+                <div class="time">1h 10m, non-stop</div>
+                <span>Sun 12/14</span><span>Sun 12/21</span>
+                <div class="price"> From $170</div>
+            </div>
+            </div>
+            
+        </div>
+        
+    </div>
+        
+        
+
+    <h2>For travel pros</h2>
+<div data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+     
+     <div class="container2">
+
+        <div class="box1">
+            <h3>Safar.ai</h3>
+            <p>Get travel questions answered</p>
+            <img class="img1"
+                src="https://content.r9cdn.net/res/images/horizon/ui/personalization/sections/ask-kayak.svg?v=60c4737db001ebb97790533971f5131e78ad2e49&cluster=5"
+                alt="pic">
+        </div>
+
+
+        
+        <div class="box1">
+            <h3>Best Time to Travel</h3>
+            <p>Know when to save</p>
+            <img class="img1"
+                src="https://content.r9cdn.net/res/images/horizon/ui/personalization/sections/best-time-travel.svg?v=371195b4ad167ef2237b12695b357aa1648e6fd2&cluster=5"
+                alt="pic">
+        </div>
+        
+        
+        <div class="box1">
+            <h3>Explore</h3>
+            <p>See destinations on your budget</p>
+            <img class="img1"
+            src="https://content.r9cdn.net/res/images/horizon/ui/personalization/sections/ask-kayak.svg?v=60c4737db001ebb97790533971f5131e78ad2e49&cluster=5"
+            alt="pic">
+        </div>
+        
+        
+        <div class="box1">
+            <h3>Trips</h3>
+            <p>Keep all your plans in one place</p>
+            <img class="img1"
+            src="https://content.r9cdn.net/res/images/horizon/ui/personalization/sections/trip-map.svg?v=76eb9f360da9c8e0cd81814c8edfa103bba64355&cluster=5"
+            alt="pic">
+        </div>
+        
+    </div>
+</div>
+    
+
+<div data-aos="zoom-out-left">
+
+    
+    <div class="container3">
+        <h2> Find the cheapest flights to anywhere </h2>
+        <p> Use the Getaway Map to compare the prices to multiple destinations. </p>
+        <img src="https://cdn.farecompareaws.com/resources/frontend/home/getaway-map/getaway-map-large.webp" alt="map">
+        <button>Find Cheap Price</button>
+    </div>
+</div>
+
+
+    <footer>
+
+        <span>@2025Safar</span>
+        <span>Privacy</span>
+        <span>Term & conditions</span>
+        <span>Ad Choice</span>
+
+        <img src="https://cdn.freebiesupply.com/images/large/2x/booking-logo-transparent.png" alt="">
+
+        <img src="https://scontent.fkhi2-2.fna.fbcdn.net/v/t39.30808-6/252608001_210147774582505_3182595268232867757_n.png?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7L8JiMgPJewQ7kNvwHCr1KK&_nc_oc=AdmbE7FH6u1P7wrStVEkPXydyodXM1zW4fib0a-cwjS2AvuBxJhVCdN4at0MNCxdDrCI49Of_u15OY3JqYVqtjkc&_nc_zt=23&_nc_ht=scontent.fkhi2-2.fna&_nc_gid=LxR2BEo3xplIIpuUHF_JLA&oh=00_AfioUg_3ubeCl0bMe3uZ14xbLzo-C-VQcOi0RhdHeG_6Lg&oe=691FEEDA"
+            alt="">
+            <br>
+        <span>Made with <i class="fa-solid fa-heart"></i> in Pakistan</span>
+
+
+    </footer>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+
+    </script>
+            <script>
+            AOS.init();   
+            </script>
+    
+</body>
+
+</html>
